@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <title>Document</title>
+    <title>My portfolio</title>
   </head>
   <body>
     <div>
@@ -20,8 +20,9 @@
           </ul>
         </nav>
       </header>
+
       <main>
-        <section class="section_about">
+        <section id= "about" class="section_about">
           <h2>About Me</h2>
           <p>
             Hello! I'm Jane, a passionate frontend developer with a love for
@@ -31,41 +32,51 @@
             intuitive designs.
           </p>
         </section>
-        <section class="section_projects">
+
+        <section id= "projects" class="section_projects">
           <h2>Projects</h2>
-          <div class="portfolio_website">
-          
-          <img src="pic1.jpg" alt="portfolio website" />
+          <div class="projects_container">
+
+            <div class="portfolio_website">
+              <img src="pic1.jpg" alt="portfolio website" />
               <h3>Portfolio Website</h3>
-              <p>A responsive web application for task management.</p>
-              </div>
+              <p>A personal portfolio site built with HTML, CSS, and JavaScript showcasing my work and skills</p>
+            </div>
             
-              <div class="weather_app">
-                <img src="pic2.jpg" alt="weather app" />
+            <div class="weather_app">
+              <img src="pic2.jpg" alt="weather app" />
               <h3>Weather App</h3>
-              <p>An interactive portfolio website showcasing my work.</p>
-              </div>
-              <div class="to_do_list">
-                <img src="pic3.jpg" alt="to do list" />
+              <p>A simple weather app using OpenWeather API to display current weather based on user's locations</p>
+            </div>
+
+            <div class="to_do_list">
+              <img src="pic3.jpg" alt="to do list" />
               <h3>To do List</h3>
               <p>
-                A mobile-first e-commerce site with seamless user experience.
+                A task management app with features like adding, editing, and removing tasks built using vanilla Javascript.
               </p>
-              </div>
-          
+            </div>
+          </div>
         </section>
-        <section class="section_contact">
+
+        <section id="contact" class="section_contact">
           <h2>Contact Me</h2>
-          <form>
-            <label for="name">Name:</label>
+          <form class ="contact_form">
+            <label for="name">Name</label>
             <input type="text" id="name" name="name" required  placeholder="your name"/>
-            <label for="email">Email:</label>
+
+            <label for="email">Email</label>
             <input type="email" id="email" name="email" required placeholder="your email"/>
-            <label for="message">Message:</label>
+
+            <label for="message">Message</label>
             <textarea id="message" name="message" required placeholder="your message"></textarea>
-            <submit type="submit">Send Message</submit>
+
+            <button type="submit">Send Message</button>
+          </form>
         </section>
+
       </main>
+
       <footer>
         <p>2024 Jane Doe. All rights reserved.</p>
       </footer>
